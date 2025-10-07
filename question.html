@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <title>Question and Answer</title>
+      <style>
+         body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            font-family: Calibri, sans-serif;
+            font-size: 3em;
+         }
+
+
+         @keyframes moveFraction {
+            0% {
+               color: yellow;
+               transform: translate(-355px, 60px);
+            }
+            50% {
+               transform: translate(0px, 60px);
+            }
+            100% {
+               color: red;
+               transform: translate(0px, 0px);
+            }
+         }
+
+
+         #answer {
+            display: inline-block;
+            animation-name: moveFraction;
+            animation-delay: 1s;
+            animation-duration: 2s;
+            animation-fill-mode: forwards;
+            color: black;
+            width: 100px;
+         }
+
+
+         #question {
+            display: inline-block;
+            transition: transform 0.6s ease-in-out;
+         }
+         span {
+            display: inline-block;
+         }
+
+         #question:hover {
+            transform: scale(0.9);
+         }
+      </style>
+   </head>
+   <body>
+      <h1 id="question">Question: &frac14; + &frac12; =<span id="answer">3/4</span></h1>
+   </body>
+</html>
